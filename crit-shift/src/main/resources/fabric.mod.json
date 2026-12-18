@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "critshift",
+  "version": "${version}",
+  "name": "Crit Shift",
+  "description": "При критическом ударе кратко нажимает шифт (1 тик).",
+  "authors": ["aronovro"],
+  "license": "MIT",
+  "icon": "assets/critshift/icon.png",
+  "environment": "client",
+  "entrypoints": { "client": ["com.critshift.CritShiftClient"] },
+  "mixins": ["critshift.mixins.json"],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
